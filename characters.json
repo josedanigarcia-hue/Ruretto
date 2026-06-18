@@ -1,0 +1,3162 @@
+[
+  {
+    "id": 1,
+    "nombre": "Monkey D. Luffy",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/6/6d/Monkey_D._Luffy_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 2,
+    "nombre": "Roronoa Zoro",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/1/15/Roronoa_Zoro_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 3,
+    "nombre": "Nami",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/a/a5/Nami_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 4,
+    "nombre": "Usopp",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/0/05/Usopp_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 5,
+    "nombre": "Sanji",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/c/c7/Sanji_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 6,
+    "nombre": "Tony Tony Chopper",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/4/41/Tony_Tony_Chopper_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 7,
+    "nombre": "Nico Robin",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/3/3c/Nico_Robin_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 8,
+    "nombre": "Franky",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/5/5a/Franky_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 9,
+    "nombre": "Brook",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/e/e8/Brook_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 10,
+    "nombre": "Jinbe",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/e/e1/Jinbe_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 11,
+    "nombre": "Vivi",
+    "afiliacion": "Civil",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/b/b0/Nefertari_Vivi_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 12,
+    "nombre": "Karoo",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 13,
+    "nombre": "Portgas D. Ace",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/9/93/Portgas_D._Ace_Anime_Infobox.png"
+  },
+  {
+    "id": 14,
+    "nombre": "Sabo",
+    "afiliacion": "Revolucionario",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/a/a3/Sabo_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 15,
+    "nombre": "Shanks",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/d/d7/Shanks_Anime_Infobox.png"
+  },
+  {
+    "id": 16,
+    "nombre": "Benn Beckman",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/2/29/Benn_Beckman_Anime_Infobox.png"
+  },
+  {
+    "id": 17,
+    "nombre": "Lucky Roux",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 18,
+    "nombre": "Yasopp",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/8/8e/Yasopp_Anime_Infobox.png"
+  },
+  {
+    "id": 19,
+    "nombre": "Silvers Rayleigh",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/c/c4/Silvers_Rayleigh_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 20,
+    "nombre": "Scopper Gaban",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/8/8c/Scopper_Gaban_Anime_Infobox.png"
+  },
+  {
+    "id": 21,
+    "nombre": "Gol D. Roger",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/0/09/Gol_D._Roger_Anime_Infobox.png"
+  },
+  {
+    "id": 22,
+    "nombre": "Kozuki Oden",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/2/2f/Kozuki_Oden_Anime_Infobox.png"
+  },
+  {
+    "id": 23,
+    "nombre": "Edward Newgate",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/e/ed/Edward_Newgate_Anime_Infobox.png"
+  },
+  {
+    "id": 24,
+    "nombre": "Marco",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/0/00/Marco_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 25,
+    "nombre": "Jozu",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/b/b5/Jozu_Anime_Infobox.png"
+  },
+  {
+    "id": 26,
+    "nombre": "Vista",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/d/dc/Vista_Anime_Infobox.png"
+  },
+  {
+    "id": 27,
+    "nombre": "Izo",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/0/07/Izo_Anime_Infobox.png"
+  },
+  {
+    "id": 28,
+    "nombre": "Thatch",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/1/15/Thatch_Anime_Infobox.png"
+  },
+  {
+    "id": 29,
+    "nombre": "Marshall D. Teach",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/4/4f/Marshall_D._Teach_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 30,
+    "nombre": "Jesus Burgess",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 31,
+    "nombre": "Shiryu",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 32,
+    "nombre": "Van Augur",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 33,
+    "nombre": "Lafitte",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 34,
+    "nombre": "Doc Q",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 35,
+    "nombre": "Stronger",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 36,
+    "nombre": "Avalo Pizarro",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 37,
+    "nombre": "Vasco Shot",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 38,
+    "nombre": "Sanjuan Wolf",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 39,
+    "nombre": "Catarina Devon",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 40,
+    "nombre": "Kuzan",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/8/80/Kuzan_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 41,
+    "nombre": "Trafalgar Law",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/9/97/Trafalgar_D._Water_Law_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 42,
+    "nombre": "Bepo",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/5/5b/Bepo_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 43,
+    "nombre": "Penguin",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/a/a3/Penguin_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 44,
+    "nombre": "Shachi",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 45,
+    "nombre": "Eustass Kid",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Desconocido",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/e/e4/Eustass_Kid_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 46,
+    "nombre": "Killer",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Desconocido",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/8/8e/Killer_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 47,
+    "nombre": "Heat",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 48,
+    "nombre": "Wire",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 49,
+    "nombre": "Jewelry Bonney",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/4/4d/Jewelry_Bonney_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 50,
+    "nombre": "Capone Bege",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/c/c0/Capone_Bege_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 51,
+    "nombre": "Vito",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 52,
+    "nombre": "Gotti",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 53,
+    "nombre": "Basil Hawkins",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Basil_Hawkins_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 54,
+    "nombre": "X Drake",
+    "afiliacion": "Marine",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/b/b0/X_Drake_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 55,
+    "nombre": "Scratchmen Apoo",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/e/e3/Scratchmen_Apoo_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 56,
+    "nombre": "Urouge",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/0/00/Urouge_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 57,
+    "nombre": "Cavendish",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/7/7e/Cavendish_Anime_Infobox.png"
+  },
+  {
+    "id": 58,
+    "nombre": "Bartolomeo",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/0/0c/Bartolomeo_Anime_Infobox.png"
+  },
+  {
+    "id": 59,
+    "nombre": "Sai",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/2/24/Sai_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 60,
+    "nombre": "Leo",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/0/0c/Leo_Anime_Infobox.png"
+  },
+  {
+    "id": 61,
+    "nombre": "Hajrudin",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/6/62/Hajrudin_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 62,
+    "nombre": "Ideo",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 63,
+    "nombre": "Orlumbus",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 64,
+    "nombre": "Don Chinjao",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/0/06/Chinjao_Anime_Infobox.png"
+  },
+  {
+    "id": 65,
+    "nombre": "Kyros",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/4/42/Kyros_Anime_Infobox.png"
+  },
+  {
+    "id": 66,
+    "nombre": "Rebecca",
+    "afiliacion": "Civil",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/0/0e/Rebecca_Anime_Infobox.png"
+  },
+  {
+    "id": 67,
+    "nombre": "Riku Dold III",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/1/13/Riku_Dold_III_Anime_Infobox.png"
+  },
+  {
+    "id": 68,
+    "nombre": "Viola",
+    "afiliacion": "Civil",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/8/8b/Viola_Anime_Infobox.png"
+  },
+  {
+    "id": 69,
+    "nombre": "Baby 5",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/1/14/Baby_5_Anime_Infobox.png"
+  },
+  {
+    "id": 70,
+    "nombre": "Senor Pink",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/5/5d/Senor_Pink_Anime_Infobox.png"
+  },
+  {
+    "id": 71,
+    "nombre": "Gladius",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/8/8e/Gladius_Anime_Infobox.png"
+  },
+  {
+    "id": 72,
+    "nombre": "Lao G",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 73,
+    "nombre": "Machvise",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 74,
+    "nombre": "Dellinger",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/3/35/Dellinger_Anime_Infobox.png"
+  },
+  {
+    "id": 75,
+    "nombre": "Trebol",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/0/0e/Trebol_Anime_Infobox.png"
+  },
+  {
+    "id": 76,
+    "nombre": "Diamante",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/7/7c/Diamante_Anime_Infobox.png"
+  },
+  {
+    "id": 77,
+    "nombre": "Pica",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/8/83/Pica_Anime_Infobox.png"
+  },
+  {
+    "id": 78,
+    "nombre": "Vergo",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/0/0e/Vergo_Anime_Infobox.png"
+  },
+  {
+    "id": 79,
+    "nombre": "Monet",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Muerto",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/3/39/Monet_Anime_Infobox.png"
+  },
+  {
+    "id": 80,
+    "nombre": "Donquixote Doflamingo",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/2/23/Donquixote_Doflamingo_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 81,
+    "nombre": "Rosinante",
+    "afiliacion": "Marine",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/c/c5/Donquixote_Rosinante_Anime_Infobox.png"
+  },
+  {
+    "id": 82,
+    "nombre": "Sugar",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/a/a0/Sugar_Anime_Infobox.png"
+  },
+  {
+    "id": 83,
+    "nombre": "Bellamy",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/7/72/Bellamy_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 84,
+    "nombre": "Charlotte Linlin",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Desconocido",
+    "rol": "Villano",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/7/7c/Charlotte_Linlin_Anime_Infobox.png"
+  },
+  {
+    "id": 85,
+    "nombre": "Katakuri",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/3/39/Charlotte_Katakuri_Anime_Infobox.png"
+  },
+  {
+    "id": 86,
+    "nombre": "Smoothie",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/6/63/Charlotte_Smoothie_Anime_Infobox.png"
+  },
+  {
+    "id": 87,
+    "nombre": "Cracker",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 88,
+    "nombre": "Perospero",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/8/8e/Charlotte_Perospero_Anime_Infobox.png"
+  },
+  {
+    "id": 89,
+    "nombre": "Daifuku",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 90,
+    "nombre": "Oven",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 91,
+    "nombre": "Brulee",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/9/9c/Charlotte_Brulee_Anime_Infobox.png"
+  },
+  {
+    "id": 92,
+    "nombre": "Pudding",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/5/5d/Charlotte_Pudding_Anime_Infobox.png"
+  },
+  {
+    "id": 93,
+    "nombre": "Mont-d'Or",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 94,
+    "nombre": "Opera",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 95,
+    "nombre": "Snack",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 96,
+    "nombre": "Kaido",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Desconocido",
+    "rol": "Villano",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/e/e8/Kaido_Anime_Infobox.png"
+  },
+  {
+    "id": 97,
+    "nombre": "Yamato",
+    "afiliacion": "Pirata",
+    "genero": "No binario",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/6/60/Yamato_Anime_Infobox.png"
+  },
+  {
+    "id": 98,
+    "nombre": "King",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/6/6d/King_Anime_Infobox.png"
+  },
+  {
+    "id": 99,
+    "nombre": "Queen",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/6/6e/Queen_Anime_Infobox.png"
+  },
+  {
+    "id": 100,
+    "nombre": "Jack",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/c/c1/Jack_Anime_Infobox.png"
+  },
+  {
+    "id": 101,
+    "nombre": "Ulti",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/1/19/Ulti_Anime_Infobox.png"
+  },
+  {
+    "id": 102,
+    "nombre": "Page One",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 103,
+    "nombre": "Black Maria",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/d/d6/Black_Maria_Anime_Infobox.png"
+  },
+  {
+    "id": 104,
+    "nombre": "Who's-Who",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 105,
+    "nombre": "Sasaki",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 106,
+    "nombre": "Kanjuro",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/a/ab/Kanjuro_Anime_Infobox.png"
+  },
+  {
+    "id": 107,
+    "nombre": "Orochi",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/d/de/Kurozumi_Orochi_Anime_Infobox.png"
+  },
+  {
+    "id": 108,
+    "nombre": "Fukurokuju",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 109,
+    "nombre": "Raizo",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/b/b8/Raizo_Anime_Infobox.png"
+  },
+  {
+    "id": 110,
+    "nombre": "Kin'emon",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/4/42/Kinemon_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 111,
+    "nombre": "Denjiro",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/2/26/Denjiro_Anime_Infobox.png"
+  },
+  {
+    "id": 112,
+    "nombre": "Kawamatsu",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/e/ec/Kawamatsu_Anime_Infobox.png"
+  },
+  {
+    "id": 113,
+    "nombre": "Ashura Doji",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/a/ac/Ashura_Doji_Anime_Infobox.png"
+  },
+  {
+    "id": 114,
+    "nombre": "Nekomamushi",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/e/e0/Nekomamushi_Anime_Infobox.png"
+  },
+  {
+    "id": 115,
+    "nombre": "Inuarashi",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/c/c4/Inuarashi_Anime_Infobox.png"
+  },
+  {
+    "id": 116,
+    "nombre": "Carrot",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/8/80/Carrot_Anime_Infobox.png"
+  },
+  {
+    "id": 117,
+    "nombre": "Pedro",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/1/11/Pedro_Anime_Infobox.png"
+  },
+  {
+    "id": 118,
+    "nombre": "Wanda",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/3/3e/Wanda_Anime_Infobox.png"
+  },
+  {
+    "id": 119,
+    "nombre": "Momonosuke",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/4/43/Kozuki_Momonosuke_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 120,
+    "nombre": "Hiyori",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/2/2e/Kozuki_Hiyori_Anime_Infobox.png"
+  },
+  {
+    "id": 121,
+    "nombre": "Tama",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/f/f5/Tama_Anime_Infobox.png"
+  },
+  {
+    "id": 122,
+    "nombre": "Toko",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/5/59/Toko_Anime_Infobox.png"
+  },
+  {
+    "id": 123,
+    "nombre": "Hyogoro",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/8/8c/Hyogoro_Anime_Infobox.png"
+  },
+  {
+    "id": 124,
+    "nombre": "Aramaki",
+    "afiliacion": "Marine",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/8/8e/Aramaki_Anime_Infobox.png"
+  },
+  {
+    "id": 125,
+    "nombre": "Issho",
+    "afiliacion": "Marine",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/2/24/Issho_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 126,
+    "nombre": "Borsalino",
+    "afiliacion": "Marine",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/f/fd/Borsalino_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 127,
+    "nombre": "Sakazuki",
+    "afiliacion": "Marine",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/0/00/Sakazuki_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 128,
+    "nombre": "Smoker",
+    "afiliacion": "Marine",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/4/4e/Smoker_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 129,
+    "nombre": "Tashigi",
+    "afiliacion": "Marine",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/a/af/Tashigi_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 130,
+    "nombre": "Coby",
+    "afiliacion": "Marine",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/c/c2/Coby_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 131,
+    "nombre": "Helmeppo",
+    "afiliacion": "Marine",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/b/b0/Helmeppo_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 132,
+    "nombre": "Monkey D. Garp",
+    "afiliacion": "Marine",
+    "genero": "Masculino",
+    "estado": "Desconocido",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/3/3b/Monkey_D._Garp_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 133,
+    "nombre": "Sengoku",
+    "afiliacion": "Marine",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/9/97/Sengoku_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 134,
+    "nombre": "Tsuru",
+    "afiliacion": "Marine",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/5/5c/Tsuru_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 135,
+    "nombre": "Hina",
+    "afiliacion": "Marine",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/1/14/Hina_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 136,
+    "nombre": "Momonga",
+    "afiliacion": "Marine",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 137,
+    "nombre": "Onigumo",
+    "afiliacion": "Marine",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 138,
+    "nombre": "Doberman",
+    "afiliacion": "Marine",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 139,
+    "nombre": "Strawberry",
+    "afiliacion": "Marine",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 140,
+    "nombre": "Sentomaru",
+    "afiliacion": "Marine",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/1/10/Sentomaru_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 141,
+    "nombre": "Vegapunk",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/3/3c/Vegapunk_Anime_Infobox.png"
+  },
+  {
+    "id": 142,
+    "nombre": "Lilith",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/6/6e/Vegapunk_Lilith_Anime_Infobox.png"
+  },
+  {
+    "id": 143,
+    "nombre": "Shaka",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/5/5f/Vegapunk_Shaka_Anime_Infobox.png"
+  },
+  {
+    "id": 144,
+    "nombre": "Edison",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 145,
+    "nombre": "Pythagoras",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 146,
+    "nombre": "Atlas",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/2/20/Vegapunk_Atlas_Anime_Infobox.png"
+  },
+  {
+    "id": 147,
+    "nombre": "York",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/a/a3/Vegapunk_York_Anime_Infobox.png"
+  },
+  {
+    "id": 148,
+    "nombre": "Bartholomew Kuma",
+    "afiliacion": "Revolucionario",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/7/7e/Bartholomew_Kuma_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 149,
+    "nombre": "Emporio Ivankov",
+    "afiliacion": "Revolucionario",
+    "genero": "No binario",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/0/00/Emporio_Ivankov_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 150,
+    "nombre": "Inazuma",
+    "afiliacion": "Revolucionario",
+    "genero": "No binario",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/6/60/Inazuma_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 151,
+    "nombre": "Dragon",
+    "afiliacion": "Revolucionario",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/e/e8/Monkey_D._Dragon_Anime_Infobox.png"
+  },
+  {
+    "id": 152,
+    "nombre": "Koala",
+    "afiliacion": "Revolucionario",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/e/e0/Koala_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 153,
+    "nombre": "Hack",
+    "afiliacion": "Revolucionario",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 154,
+    "nombre": "Belo Betty",
+    "afiliacion": "Revolucionario",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/a/a8/Belo_Betty_Anime_Infobox.png"
+  },
+  {
+    "id": 155,
+    "nombre": "Morley",
+    "afiliacion": "Revolucionario",
+    "genero": "No binario",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/d/d3/Morley_Anime_Infobox.png"
+  },
+  {
+    "id": 156,
+    "nombre": "Lindbergh",
+    "afiliacion": "Revolucionario",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/c/c2/Lindbergh_Anime_Infobox.png"
+  },
+  {
+    "id": 157,
+    "nombre": "Buggy",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/8/88/Buggy_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 158,
+    "nombre": "Alvida",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/0/06/Alvida_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 159,
+    "nombre": "Mohji",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 160,
+    "nombre": "Cabaji",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 161,
+    "nombre": "Richie",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 162,
+    "nombre": "Mr. 3",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/1/11/Galdino_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 163,
+    "nombre": "Mr. 2 Bon Clay",
+    "afiliacion": "Pirata",
+    "genero": "No binario",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/c/c5/Bentham_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 164,
+    "nombre": "Mr. 1",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 165,
+    "nombre": "Miss Doublefinger",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 166,
+    "nombre": "Miss Goldenweek",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 167,
+    "nombre": "Crocodile",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/5/52/Crocodile_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 168,
+    "nombre": "Daz Bones",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 169,
+    "nombre": "Nefertari Cobra",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/a/af/Nefertari_Cobra_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 170,
+    "nombre": "Pell",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/b/b6/Pell_Anime_Infobox.png"
+  },
+  {
+    "id": 171,
+    "nombre": "Chaka",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 172,
+    "nombre": "Wapol",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/5/59/Wapol_Anime_Infobox.png"
+  },
+  {
+    "id": 173,
+    "nombre": "Dalton",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/5/5b/Dalton_Anime_Infobox.png"
+  },
+  {
+    "id": 174,
+    "nombre": "Dr. Kureha",
+    "afiliacion": "Civil",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/e/e8/Kureha_Anime_Infobox.png"
+  },
+  {
+    "id": 175,
+    "nombre": "Hiriluk",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/3/3e/Hiriluk_Anime_Infobox.png"
+  },
+  {
+    "id": 176,
+    "nombre": "Arlong",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/b/b0/Arlong_Anime_Infobox.png"
+  },
+  {
+    "id": 177,
+    "nombre": "Hachi",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/e/e4/Hachi_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 178,
+    "nombre": "Kuroobi",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 179,
+    "nombre": "Chew",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 180,
+    "nombre": "Kuro",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/5/5f/Kuro_Anime_Infobox.png"
+  },
+  {
+    "id": 181,
+    "nombre": "Jango",
+    "afiliacion": "Marine",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 182,
+    "nombre": "Fullbody",
+    "afiliacion": "Marine",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 183,
+    "nombre": "Gin",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Desconocido",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 184,
+    "nombre": "Don Krieg",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/1/14/Don_Krieg_Anime_Infobox.png"
+  },
+  {
+    "id": 185,
+    "nombre": "Pearl",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 186,
+    "nombre": "Mihawk",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/b/b7/Dracule_Mihawk_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 187,
+    "nombre": "Perona",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/1/13/Perona_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 188,
+    "nombre": "Gecko Moria",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/7/7b/Gecko_Moria_Anime_Infobox.png"
+  },
+  {
+    "id": 189,
+    "nombre": "Absalom",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/7/72/Absalom_Anime_Infobox.png"
+  },
+  {
+    "id": 190,
+    "nombre": "Hogback",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/5/55/Hogback_Anime_Infobox.png"
+  },
+  {
+    "id": 191,
+    "nombre": "Ryuma",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/0/06/Ryuma_Anime_Infobox.png"
+  },
+  {
+    "id": 192,
+    "nombre": "Oars",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 193,
+    "nombre": "Caesar Clown",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/2/21/Caesar_Clown_Anime_Infobox.png"
+  },
+  {
+    "id": 194,
+    "nombre": "Hody Jones",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/2/2a/Hody_Jones_Anime_Infobox.png"
+  },
+  {
+    "id": 195,
+    "nombre": "Vander Decken IX",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 196,
+    "nombre": "Shirahoshi",
+    "afiliacion": "Civil",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/d/d6/Shirahoshi_Anime_Infobox.png"
+  },
+  {
+    "id": 197,
+    "nombre": "Fukaboshi",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/e/e0/Fukaboshi_Anime_Infobox.png"
+  },
+  {
+    "id": 198,
+    "nombre": "Neptune",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/2/26/Neptune_Anime_Infobox.png"
+  },
+  {
+    "id": 199,
+    "nombre": "Fisher Tiger",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/7/7c/Fisher_Tiger_Anime_Infobox.png"
+  },
+  {
+    "id": 200,
+    "nombre": "Otohime",
+    "afiliacion": "Civil",
+    "genero": "Femenino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/5/51/Otohime_Anime_Infobox.png"
+  },
+  {
+    "id": 201,
+    "nombre": "Jaguar D. Saul",
+    "afiliacion": "Marine",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/e/eb/Jaguar_D._Saul_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 202,
+    "nombre": "Spandam",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/5/5c/Spandam_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 203,
+    "nombre": "Spandine",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 204,
+    "nombre": "Rob Lucci",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/2/2c/Rob_Lucci_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 205,
+    "nombre": "Kaku",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/f/f9/Kaku_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 206,
+    "nombre": "Jabra",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 207,
+    "nombre": "Blueno",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 208,
+    "nombre": "Kumadori",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 209,
+    "nombre": "Fukurou",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 210,
+    "nombre": "Kalifa",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/d/d6/Kalifa_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 211,
+    "nombre": "Nero",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 212,
+    "nombre": "Sadi",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 213,
+    "nombre": "Magellan",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/f/f4/Magellan_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 214,
+    "nombre": "Hannyabal",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/b/b5/Hannyabal_Anime_Infobox.png"
+  },
+  {
+    "id": 215,
+    "nombre": "Domino",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 216,
+    "nombre": "Tom",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 217,
+    "nombre": "Kokoro",
+    "afiliacion": "Civil",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/6/6e/Kokoro_Anime_Infobox.png"
+  },
+  {
+    "id": 218,
+    "nombre": "Iceburg",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/a/a0/Iceburg_Anime_Infobox.png"
+  },
+  {
+    "id": 219,
+    "nombre": "Paulie",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/0/07/Paulie_Anime_Infobox.png"
+  },
+  {
+    "id": 220,
+    "nombre": "Gan Fall",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/c/ca/Gan_Fall_Anime_Infobox.png"
+  },
+  {
+    "id": 221,
+    "nombre": "Wyper",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/7/71/Wyper_Anime_Infobox.png"
+  },
+  {
+    "id": 222,
+    "nombre": "Conis",
+    "afiliacion": "Civil",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 223,
+    "nombre": "Pagaya",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 224,
+    "nombre": "Enel",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/5/5a/Enel_Anime_Infobox.png"
+  },
+  {
+    "id": 225,
+    "nombre": "Ohm",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 226,
+    "nombre": "Satori",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 227,
+    "nombre": "Gedatsu",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 228,
+    "nombre": "Shura",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 229,
+    "nombre": "Aisa",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 230,
+    "nombre": "Mont Blanc Cricket",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/0/06/Mont_Blanc_Cricket_Anime_Infobox.png"
+  },
+  {
+    "id": 231,
+    "nombre": "Noland",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 232,
+    "nombre": "Calgara",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 233,
+    "nombre": "Johnny",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 234,
+    "nombre": "Yosaku",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 235,
+    "nombre": "Nojiko",
+    "afiliacion": "Civil",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/3/39/Nojiko_Anime_Infobox.png"
+  },
+  {
+    "id": 236,
+    "nombre": "Genzo",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/2/20/Genzo_Anime_Infobox.png"
+  },
+  {
+    "id": 237,
+    "nombre": "Makino",
+    "afiliacion": "Civil",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/a/a2/Makino_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 238,
+    "nombre": "Dadan",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/7/77/Curly_Dadan_Anime_Infobox.png"
+  },
+  {
+    "id": 239,
+    "nombre": "Woop Slap",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 240,
+    "nombre": "Higuma",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 241,
+    "nombre": "Merry",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 242,
+    "nombre": "Kaya",
+    "afiliacion": "Civil",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/8/87/Kaya_Anime_Infobox.png"
+  },
+  {
+    "id": 243,
+    "nombre": "Laboon",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/2/27/Laboon_Anime_Infobox.png"
+  },
+  {
+    "id": 244,
+    "nombre": "Crocus",
+    "afiliacion": "Civil",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/6/60/Crocus_Anime_Infobox.png"
+  },
+  {
+    "id": 245,
+    "nombre": "Duval",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/6/61/Duval_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 246,
+    "nombre": "Camie",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/f/f5/Camie_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 247,
+    "nombre": "Pappag",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 248,
+    "nombre": "Boa Hancock",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/a/a4/Boa_Hancock_Anime_Post_Timeskip_Infobox.png"
+  },
+  {
+    "id": 249,
+    "nombre": "Boa Sandersonia",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 250,
+    "nombre": "Boa Marigold",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 251,
+    "nombre": "Marguerite",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 252,
+    "nombre": "Gloriosa",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 253,
+    "nombre": "Stussy",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/5/5d/Stussy_Anime_Infobox.png"
+  },
+  {
+    "id": 254,
+    "nombre": "Buckingham Stussy",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "si",
+    "imagen": null
+  },
+  {
+    "id": 255,
+    "nombre": "Weevil",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/c/cb/Edward_Weevil_Anime_Infobox.png"
+  },
+  {
+    "id": 256,
+    "nombre": "Imu",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Desconocido",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/f/f1/Imu_Anime_Infobox.png"
+  },
+  {
+    "id": 257,
+    "nombre": "Saint Charlos",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 258,
+    "nombre": "Saint Roswald",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 259,
+    "nombre": "Saint Shalria",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 260,
+    "nombre": "Figarland Garling",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/5/5e/Figarland_Garling_Anime_Infobox.png"
+  },
+  {
+    "id": 261,
+    "nombre": "Saturn",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/c/c4/Saint_Jaygarcia_Saturn_Anime_Infobox.png"
+  },
+  {
+    "id": 262,
+    "nombre": "Mars",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/e/e2/Saint_Topman_Warcury_Anime_Infobox.png"
+  },
+  {
+    "id": 263,
+    "nombre": "Warcury",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/d/d4/Saint_Ethanbaron_V._Nusjuro_Anime_Infobox.png"
+  },
+  {
+    "id": 264,
+    "nombre": "Ju Peter",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/3/35/Saint_Ju_Peter_Anime_Infobox.png"
+  },
+  {
+    "id": 265,
+    "nombre": "Nusjuro",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/d/d4/Saint_Ethanbaron_V._Nusjuro_Anime_Infobox.png"
+  },
+  {
+    "id": 266,
+    "nombre": "S-Hawk",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 267,
+    "nombre": "S-Snake",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 268,
+    "nombre": "S-Bear",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 269,
+    "nombre": "S-Shark",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 270,
+    "nombre": "S-Gecko",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 271,
+    "nombre": "Vinsmoke Judge",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/3/39/Vinsmoke_Judge_Anime_Infobox.png"
+  },
+  {
+    "id": 272,
+    "nombre": "Vinsmoke Sora",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Vinsmoke_Sora_Anime_Infobox.png"
+  },
+  {
+    "id": 273,
+    "nombre": "Banchina",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "si",
+    "imagen": null
+  },
+  {
+    "id": 274,
+    "nombre": "Olvia",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/5/52/Nico_Olvia_Anime_Infobox.png"
+  },
+  {
+    "id": 275,
+    "nombre": "Portgas D. Rouge",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/e/e9/Portgas_D._Rouge_Anime_Infobox.png"
+  },
+  {
+    "id": 276,
+    "nombre": "Belle-mere",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/1/14/Belle-m%C3%A8re_Anime_Infobox.png"
+  },
+  {
+    "id": 277,
+    "nombre": "Kozuki Toki",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/9/9c/Kozuki_Toki_Anime_Infobox.png"
+  },
+  {
+    "id": 278,
+    "nombre": "Scarlett",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/a/a3/Scarlett_Anime_Infobox.png"
+  },
+  {
+    "id": 279,
+    "nombre": "Ginny",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/0/00/Ginny_Anime_Infobox.png"
+  },
+  {
+    "id": 280,
+    "nombre": "Koushirou",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/5/5c/Koushirou_Anime_Infobox.png"
+  },
+  {
+    "id": 281,
+    "nombre": "Vinsmoke Reiju",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/9/97/Vinsmoke_Reiju_Anime_Infobox.png"
+  },
+  {
+    "id": 282,
+    "nombre": "Vinsmoke Ichiji",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 283,
+    "nombre": "Vinsmoke Niji",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 284,
+    "nombre": "Vinsmoke Yonji",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 285,
+    "nombre": "Loki",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 286,
+    "nombre": "Road",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 287,
+    "nombre": "Gerd",
+    "afiliacion": "Pirata",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 288,
+    "nombre": "Goldberg",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 289,
+    "nombre": "Ripley",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 290,
+    "nombre": "Jarul",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Protagonista/Aliado",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 291,
+    "nombre": "Harald",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": null
+  },
+  {
+    "id": 292,
+    "nombre": "Ida",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "si",
+    "imagen": null
+  },
+  {
+    "id": 293,
+    "nombre": "Estrid",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "si",
+    "imagen": null
+  },
+  {
+    "id": 294,
+    "nombre": "Stansen",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 295,
+    "nombre": "Kiba",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 296,
+    "nombre": "Wolf",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 297,
+    "nombre": "Raideen",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 298,
+    "nombre": "Figarland Shamrock",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 299,
+    "nombre": "Gunko",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Femenino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 300,
+    "nombre": "Saint Sommers",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 301,
+    "nombre": "Saint Killingham",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 302,
+    "nombre": "Rocks D. Xebec",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/1/12/Rocks_D._Xebec_Anime_Infobox.png"
+  },
+  {
+    "id": 303,
+    "nombre": "Ochoku",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 304,
+    "nombre": "Silver Axe",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 305,
+    "nombre": "Magnolia",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "si",
+    "imagen": null
+  },
+  {
+    "id": 306,
+    "nombre": "Ganzui",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 307,
+    "nombre": "Eris",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "si",
+    "imagen": null
+  },
+  {
+    "id": 308,
+    "nombre": "Imu (No binario)",
+    "afiliacion": "Gobierno Mundial",
+    "genero": "No binario",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 309,
+    "nombre": "Kuina",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/a/a5/Kuina_Anime_Infobox.png"
+  },
+  {
+    "id": 310,
+    "nombre": "Shiki",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Vivo",
+    "rol": "Villano",
+    "padres": "no",
+    "imagen": "https://static.wikia.nocookie.net/onepiece/images/9/9a/Shiki_Anime_Infobox.png"
+  },
+  {
+    "id": 311,
+    "nombre": "Captain John",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 312,
+    "nombre": "Gill Bastar",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 313,
+    "nombre": "Barbel",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 314,
+    "nombre": "Yorki",
+    "afiliacion": "Pirata",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Secundario",
+    "padres": "no",
+    "imagen": null
+  },
+  {
+    "id": 315,
+    "nombre": "Leuven",
+    "afiliacion": "Otro",
+    "genero": "Masculino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": null
+  },
+  {
+    "id": 316,
+    "nombre": "Candel",
+    "afiliacion": "Otro",
+    "genero": "Femenino",
+    "estado": "Muerto",
+    "rol": "Protagonista/Aliado",
+    "padres": "si",
+    "imagen": null
+  }
+]
